@@ -24,7 +24,9 @@ public class DigitSum {
         String digits = Integer.toString(n);
         int sum = 0;
         for (int i = 0; i < digits.length(); i++) {
-            sum += Integer.parseInt(digits.substring(i, i+1));
+            if (digits.charAt(i) != '-') {
+                sum += Integer.parseInt(digits.substring(i, i + 1));
+            }
         }
         return sum;
     }
