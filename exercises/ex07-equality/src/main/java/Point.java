@@ -1,5 +1,3 @@
-import java.util.Objects;
-
 /**
  * Exercise (Chapter 2: Classes) — overriding {@code toString}, {@code equals},
  * and {@code hashCode}.
@@ -29,11 +27,6 @@ public class Point {
     this.x = x;
     this.y = y;
   }
-
-//  public Point(String name) {
-//    this(1,1);
-//    this.name = name;
-//  }
 
   public int getX() {
     return x;
@@ -73,7 +66,7 @@ public class Point {
    */
   @Override
   public int hashCode() {
-    // TODO: Objects.hash(x, y) is an easy way to combine the fields.
-    return 0;
+    String code = "1" + x + "1" + y;
+    return Integer.parseInt(code);
   }
 }
